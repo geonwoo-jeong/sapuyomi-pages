@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><title>検索 | Sapuri</title><meta name="description" content="Sapuriのサプリメント記事をキーワードで検索できます。成分、注意点、比較表、FAQを横断して探せます。"><meta name="robots" content="noindex,nofollow"><link rel="canonical" href="https://sapuyomi.com/search/"><link rel="alternate" type="application/rss+xml" title="Sapuri RSS" href="https://sapuyomi.com/rss.xml"><meta property="og:site_name" content="Sapuri"><meta property="og:title" content="検索 | Sapuri"><meta property="og:description" content="Sapuriのサプリメント記事をキーワードで検索できます。成分、注意点、比較表、FAQを横断して探せます。"><meta property="og:type" content="website"><meta property="og:url" content="https://sapuyomi.com/search/"><meta property="og:image" content="https://sapuyomi.com/og/default.png"><meta property="og:image:secure_url" content="https://sapuyomi.com/og/default.png"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Sapuriのサプリメント記事をキーワードで検索できます。成分、注意点、比較表、FAQを横断して探せます。"><meta property="og:locale" content="ja_JP"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="検索 | Sapuri"><meta name="twitter:description" content="Sapuriのサプリメント記事をキーワードで検索できます。成分、注意点、比較表、FAQを横断して探せます。"><meta name="twitter:image" content="https://sapuyomi.com/og/default.png"><meta name="twitter:image:alt" content="Sapuriのサプリメント記事をキーワードで検索できます。成分、注意点、比較表、FAQを横断して探せます。"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Sapuri","description":"サプリメント選びの根拠、比較、注意点をわかりやすく整理する日本語ブログです。","url":"https://sapuyomi.com/","logo":{"@type":"ImageObject","url":"https://sapuyomi.com/favicon.svg"},"contactPoint":{"@type":"ContactPoint","contactType":"editorial","url":"mailto:editorial@sapuyomi.com"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Sapuri","description":"サプリメント選びの根拠、比較、注意点をわかりやすく整理する日本語ブログです。","url":"https://sapuyomi.com/","inLanguage":"ja","potentialAction":{"@type":"SearchAction","target":"https://sapuyomi.com/search/?q={search_term_string}","query-input":"required name=search_term_string"}}</script><link rel="stylesheet" href="/_astro/BaseLayout.RCTWyyev.css"></head><body><a class="skip-link" href="#main-content">本文へ移動</a><header class="site-header"><div class="header-inner"><a class="brand" href="/"><span class="brand-mark">S</span><span class="brand-text"><strong>Sapuri</strong><small>サプリメント根拠ノート</small></span></a><nav aria-label="主要ナビゲーション"><a href="/blog/">記事一覧</a><a href="/iherb/">iHerb</a><a href="/buying-guides/">購入ガイド</a><a href="/search/">検索</a><a href="/rss.xml">RSS</a></nav></div></header><main id="main-content"><section class="search-page" aria-labelledby="search-title"><div class="section-heading"><p class="eyebrow">Search</p><h1 id="search-title">記事検索</h1><p class="lede">成分名、目的、注意点などのキーワードでサプリメント記事を検索できます。</p></div><div id="search" class="pagefind-ui"></div><noscript><p>記事検索を利用するにはJavaScriptを有効にしてください。JavaScriptを使わない場合は<a href="/blog/">記事一覧</a>から各記事を確認できます。</p></noscript></section><link rel="stylesheet" href="/pagefind/pagefind-ui.css"><script src="/pagefind/pagefind-ui.js"></script><script>
+    window.addEventListener("DOMContentLoaded", () => {
+      const initialQuery = new URLSearchParams(window.location.search)
+        .get("q")
+        ?.trim();
+
+      new PagefindUI({
+        element: "#search",
+        showSubResults: true,
+        translations: {
+          placeholder: "成分名やキーワードを入力",
+          clear_search: "検索をクリア",
+          load_more: "さらに表示",
+          search_label: "記事検索",
+          filters_label: "フィルター",
+          zero_results: "[SEARCH_TERM] に一致する記事はありません",
+          many_results: "[COUNT] 件の記事が見つかりました",
+          one_result: "[COUNT] 件の記事が見つかりました",
+          alt_search: "[SEARCH_TERM] の代わりに [DIFFERENT_TERM] で検索",
+          search_suggestion: "[SEARCH_TERM] で検索",
+          searching: "[SEARCH_TERM] を検索中",
+        },
+      });
+
+      if (!initialQuery) {
+        return;
+      }
+
+      window.setTimeout(() => {
+        const input = document.querySelector(
+          "#search .pagefind-ui__search-input",
+        );
+
+        if (!(input instanceof HTMLInputElement)) {
+          return;
+        }
+
+        input.value = initialQuery;
+        input.dispatchEvent(new Event("input", { bubbles: true }));
+      }, 0);
+    });
+  </script></main><footer class="site-footer"><div><strong>Sapuri</strong><p>成分、比較、注意点、更新日を明確に示すサプリメントブログ。</p><nav class="footer-links" aria-label="サイトポリシーナビゲーション"><a href="/about/">運営者情報</a><a href="/editorial-policy/">編集方針</a><a href="/affiliate-disclosure/">広告・アフィリエイト</a><a href="/label-guide/">ラベルの読み方</a><a href="/medical-disclaimer/">医療免責</a><a href="/contact/">お問い合わせ</a><a href="/ai-policy/">AIポリシー</a></nav></div><p>&copy; 2026 Sapuri</p></footer></body></html>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">プロバイオティクスサプリの見方</title>
+  <desc id="desc">菌株名、保存条件、体調メモを整理するSapuriのOG画像</desc>
+  <rect width="1200" height="630" fill="#ecfdf5" />
+  <rect x="72" y="72" width="1056" height="486" rx="24" fill="#ffffff" stroke="#059669" stroke-width="3" />
+  <circle cx="840" cy="268" r="54" fill="#10b981" />
+  <circle cx="960" cy="218" r="38" fill="#34d399" />
+  <circle cx="1012" cy="356" r="62" fill="#047857" />
+  <text x="112" y="178" fill="#047857" font-family="Arial, sans-serif" font-size="34" font-weight="700">SAPURI</text>
+  <text x="112" y="288" fill="#1b1d1f" font-family="Arial, sans-serif" font-size="68" font-weight="800">プロバイオ</text>
+  <text x="112" y="372" fill="#1b1d1f" font-family="Arial, sans-serif" font-size="68" font-weight="800">見方整理</text>
+  <text x="112" y="464" fill="#5f6470" font-family="Arial, sans-serif" font-size="32">菌株、保存、体調記録を確認</text>
+</svg>

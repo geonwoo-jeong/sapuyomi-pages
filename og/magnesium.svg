@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">マグネシウムサプリと夜の習慣</title>
+  <desc id="desc">マグネシウムサプリの含有量、体調、医薬品との関係を整理するSapuriのOG画像</desc>
+  <rect width="1200" height="630" fill="#eef2ff" />
+  <rect x="72" y="72" width="1056" height="486" rx="24" fill="#ffffff" stroke="#6366f1" stroke-width="3" />
+  <path d="M910 148c-34 62-20 142 36 188 42 34 96 39 140 18-28 66-94 112-170 112-102 0-184-82-184-184 0-72 42-136 104-166 22-10 48 10 74 32z" fill="#6366f1" opacity=".86" />
+  <text x="112" y="178" fill="#4338ca" font-family="Arial, sans-serif" font-size="34" font-weight="700">SAPURI</text>
+  <text x="112" y="288" fill="#1b1d1f" font-family="Arial, sans-serif" font-size="68" font-weight="800">マグネシウム</text>
+  <text x="112" y="372" fill="#1b1d1f" font-family="Arial, sans-serif" font-size="68" font-weight="800">夜習慣</text>
+  <text x="112" y="464" fill="#5f6470" font-family="Arial, sans-serif" font-size="32">食事、種類、体調との相性を見る</text>
+</svg>

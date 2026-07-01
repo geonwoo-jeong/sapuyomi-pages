@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">プロテインパウダー初心者向け比較</title>
+  <desc id="desc">たんぱく質量、原材料、アレルゲンを整理するSapuriのOG画像</desc>
+  <rect width="1200" height="630" fill="#fef2f2" />
+  <rect x="72" y="72" width="1056" height="486" rx="24" fill="#ffffff" stroke="#dc2626" stroke-width="3" />
+  <rect x="810" y="210" width="250" height="238" rx="36" fill="#ef4444" />
+  <rect x="858" y="158" width="154" height="70" rx="20" fill="#b91c1c" />
+  <text x="112" y="178" fill="#b91c1c" font-family="Arial, sans-serif" font-size="34" font-weight="700">SAPURI</text>
+  <text x="112" y="288" fill="#1b1d1f" font-family="Arial, sans-serif" font-size="68" font-weight="800">プロテイン</text>
+  <text x="112" y="372" fill="#1b1d1f" font-family="Arial, sans-serif" font-size="68" font-weight="800">初心者比較</text>
+  <text x="112" y="464" fill="#5f6470" font-family="Arial, sans-serif" font-size="32">量、原材料、アレルゲンを見る</text>
+</svg>

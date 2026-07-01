@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">オメガ3サプリのラベル比較</title>
+  <desc id="desc">EPA、DHA、原材料、注意事項を比較するSapuriのOG画像</desc>
+  <rect width="1200" height="630" fill="#e0f2fe" />
+  <rect x="72" y="72" width="1056" height="486" rx="24" fill="#ffffff" stroke="#0284c7" stroke-width="3" />
+  <path d="M812 310c62-74 166-82 246-12-80 72-184 66-246-12z" fill="#0284c7" />
+  <path d="M812 310l-72-46v92z" fill="#0ea5e9" />
+  <circle cx="1028" cy="300" r="10" fill="#ffffff" />
+  <text x="112" y="178" fill="#0369a1" font-family="Arial, sans-serif" font-size="34" font-weight="700">SAPURI</text>
+  <text x="112" y="288" fill="#1b1d1f" font-family="Arial, sans-serif" font-size="68" font-weight="800">オメガ3</text>
+  <text x="112" y="372" fill="#1b1d1f" font-family="Arial, sans-serif" font-size="68" font-weight="800">ラベル比較</text>
+  <text x="112" y="464" fill="#5f6470" font-family="Arial, sans-serif" font-size="32">EPA、DHA、原材料、注意表示</text>
+</svg>

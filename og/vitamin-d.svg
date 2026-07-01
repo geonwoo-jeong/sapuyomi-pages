@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">ビタミンDサプリの基本ポイント</title>
+  <desc id="desc">ビタミンDサプリの成分量、表示、注意点を整理するSapuriのOG画像</desc>
+  <rect width="1200" height="630" fill="#fff8e1" />
+  <rect x="72" y="72" width="1056" height="486" rx="24" fill="#ffffff" stroke="#f5c542" stroke-width="3" />
+  <circle cx="946" cy="190" r="86" fill="#f5c542" />
+  <text x="112" y="178" fill="#b45309" font-family="Arial, sans-serif" font-size="34" font-weight="700">SAPURI</text>
+  <text x="112" y="288" fill="#1b1d1f" font-family="Arial, sans-serif" font-size="68" font-weight="800">ビタミンD</text>
+  <text x="112" y="372" fill="#1b1d1f" font-family="Arial, sans-serif" font-size="68" font-weight="800">基本チェック</text>
+  <text x="112" y="464" fill="#5f6470" font-family="Arial, sans-serif" font-size="32">量、重複、相談すべきケースを確認</text>
+</svg>
